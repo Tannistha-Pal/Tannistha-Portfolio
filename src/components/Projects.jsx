@@ -34,6 +34,27 @@ const Projects = ({ isVisible }) => {
       liveUrl: '',
       githubUrl: '',
     }
+    ,
+    {
+      title: 'Iraaya',
+      subtitle: 'Personal Portfolio',
+      description: 'A modern, responsive portfolio showcasing projects and contact information.',
+      image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=60',
+      tech: ['React', 'Vite', 'CSS'],
+      features: ['Responsive Layout', 'Interactive Sections', 'Performance Optimized'],
+      liveUrl: 'https://iraaya.vercel.app/',
+      githubUrl: '',
+    },
+    {
+      title: 'Blue Wave Hotel & Resorts',
+      subtitle: 'Hospitality Website',
+      description: 'A hotel & resort website with galleries, amenities, and booking information.',
+      image: 'https://images.unsplash.com/photo-1501117716987-c8e5b9f0a6a1?auto=format&fit=crop&w=600&q=60',
+      tech: ['HTML', 'CSS', 'JavaScript'],
+      features: ['Gallery', 'Booking Info', 'Responsive Design'],
+      liveUrl: 'https://blue-wave-hotel-resorts.vercel.app/',
+      githubUrl: '',
+    }
   ]
 
   return (
