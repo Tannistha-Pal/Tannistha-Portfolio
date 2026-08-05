@@ -46,6 +46,16 @@ const Projects = ({ isVisible }) => {
       githubUrl: '',
     },
     {
+      title: 'Accurate Lab',
+      subtitle: 'Lab Management Dashboard',
+      description: 'A polished lab management dashboard for Accurate Lab with analytics, booking, and equipment tracking.',
+      image: 'https://images.unsplash.com/photo-1581091870622-2f114455b4ad?auto=format&fit=crop&w=600&q=60',
+      tech: ['React', 'Vite', 'CSS'],
+      features: ['Analytics Dashboard', 'Booking Management', 'Equipment Tracking', 'Responsive UI'],
+      liveUrl: 'https://accurate-lab.vercel.app/',
+      githubUrl: '',
+    },
+    {
       title: 'Blue Wave Hotel & Resorts',
       subtitle: 'Hospitality Website',
       description: 'A hotel & resort website with galleries, amenities, and booking information.',
